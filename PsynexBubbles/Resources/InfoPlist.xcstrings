@@ -1,0 +1,24 @@
+{
+  "sourceLanguage" : "uk",
+  "strings" : {
+    "NSMotionUsageDescription" : {
+      "comment" : "Motion usage description",
+      "extractionState" : "manual",
+      "localizations" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рух телефона зсуває бульбашки на екрані. Дані не зберігаються і нікуди не надсилаються."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phone motion shifts the bubbles on screen. The data is not stored or sent anywhere."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
