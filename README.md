@@ -14,6 +14,12 @@
 
 </div>
 
+## Демо
+
+<video src="https://github.com/ddyachok/psynex-ios-bubbles/raw/main/Demo/bubbles-demo.mp4" controls muted playsinline width="320"></video>
+
+Якщо відео не відтворюється: [Demo/bubbles-demo.mp4](Demo/bubbles-demo.mp4), 73 с.
+
 ## Як зібрати
 
 - Xcode 27.2, iOS 26.4+. Swift 6.
