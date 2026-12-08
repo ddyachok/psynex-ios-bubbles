@@ -16,9 +16,9 @@
 
 ## Демо
 
-<video src="https://github.com/ddyachok/psynex-ios-bubbles/raw/main/Demo/bubbles-demo.mp4" controls muted playsinline width="320"></video>
+[![Демо: перші 25 секунд](Demo/bubbles-demo.gif)](Demo/bubbles-demo.mp4)
 
-Якщо відео не відтворюється: [Demo/bubbles-demo.mp4](Demo/bubbles-demo.mp4), 73 с.
+Це перші 25 секунд. Повне відео, 73 с: [Demo/bubbles-demo.mp4](Demo/bubbles-demo.mp4).
 
 ## Як зібрати
 
